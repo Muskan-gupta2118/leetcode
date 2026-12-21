@@ -8,33 +8,56 @@ public class problem_20 {
         int[] result = obj.rearrangeArray(nums, k);
         System.out.println(Arrays.toString(result));
     }
-    public int[] rearrangeArray(int[] nums,long k) {
+    public int[] rearrangeArray(int[] nums, long k) {
+
         Arrays.sort(nums);
+
         long sum = 0;
-        // Try ascending order
+
+        // Check ascending order
+        boolean valid = true;
+
         for (int num : nums) {
             sum += num;
+
             if (sum == k) {
-                reverse(nums);
+                valid = false;
                 break;
             }
         }
-        // Check whether the rearranged array is valid
+
+        if (valid) {
+            return nums;
+        }
+
+        // Try descending order
+        reverse(nums);
+
         sum = 0;
+
         for (int num : nums) {
             sum += num;
+
             if (sum == k) {
-              return new int[0];
+                return new int[0];
             }
         }
-        return nums; }
+
+        return nums;
+    }
+
     public void reverse(int[] nums) {
+
         int left = 0;
         int right = nums.length - 1;
+
         while (left < right) {
             int temp = nums[left];
             nums[left] = nums[right];
             nums[right] = temp;
+
             left++;
-            right--;}}
+            right--;
+        }
+    }
 }
