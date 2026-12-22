@@ -5,12 +5,9 @@ def isPowerOfTwo(n):
         return False
     return (n & (n - 1)) == 0
 
-
 # Example input
 n = 16
-
 # Function call
 result = isPowerOfTwo(n)
-
 # Output
 print("Output:", result)
