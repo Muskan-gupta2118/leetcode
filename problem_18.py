@@ -4,7 +4,7 @@ def isPalindrome(s):
     # Keep only alphanumeric characters and convert to lowercase
     for ch in s:
         if ch.isalnum():
-            cleaned += ch.lower()
+            cleaned +=  ch.lower()
 
     # Check palindrome
     return cleaned == cleaned[::-1]
