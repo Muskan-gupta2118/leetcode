@@ -9,17 +9,12 @@ public class problem_20 {
         System.out.println(Arrays.toString(result));
     }
     public int[] rearrangeArray(int[] nums, long k) {
-
         Arrays.sort(nums);
-
         long sum = 0;
-
         // Check ascending order
         boolean valid = true;
-
         for (int num : nums) {
             sum += num;
-
             if (sum == k) {
                 valid = false;
                 break;
