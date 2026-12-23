@@ -18,7 +18,7 @@ def getRow(rowIndex):
 rowIndex = 4
 
 # Function call
-result = getRow(rowIndex)
+result =  getRow(rowIndex)
 
 # Output
 print("Output :", result)
