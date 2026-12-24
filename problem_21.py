@@ -16,9 +16,7 @@ def getRow(rowIndex):
 
 # Example input
 rowIndex = 4
-
 # Function call
 result =  getRow(rowIndex)
-
 # Output
 print("Output :", result)
