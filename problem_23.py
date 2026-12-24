@@ -9,8 +9,6 @@ class Book:
     def __str__(self):
         status = "Available..." if self.available else "Borrowed"
         return f"{self.book_id} | {self.title} | {self.author} | {status}"
-
-
 class Library:
     def __init__(self):
         self.books = []
