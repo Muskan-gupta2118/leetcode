@@ -10,8 +10,6 @@ def plusOne(digits):
     
     # If all digits were 9 (e.g., 999 → 1000)
     return [1] + digits
-
-
 # Example input
 digits = [1, 2, 3]
 
