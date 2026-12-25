@@ -14,7 +14,6 @@ def lengthOfLastWord(s: str) -> int:
     # skip trailing spaces
     while i >= 0 and s[i] == ' ':
         i -= 1
-
     # count last word
     while i >= 0 and s[i] != ' ':
         length += 1
