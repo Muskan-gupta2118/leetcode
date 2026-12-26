@@ -12,14 +12,11 @@ class Book:
 class Library:
     def __init__(self):
         self.books = []
-
     def add_book(self, book):
         self.books.append(book)
-
     def display_books(self):
         for book in self.books:
-            print(book)
-
+            print(book)            
     def borrow_book(self, book_id):
         for book in self.books:
             if book.book_id == book_id:
@@ -30,7 +27,6 @@ class Library:
                     print("Book is already borrowed.")
                 return
         print("Book not found.")
-
     def return_book(self, book_id):
         for book in self.books:
             if book.book_id == book_id:
@@ -38,19 +34,11 @@ class Library:
                 print("Book returned.")
                 return
         print("Book not found.")
-
-
 library = Library()
-
 library.add_book(Book(101, "Python", "Guido"))
 library.add_book(Book(102, "Java", "James"))
-
-library.display_books()
-
+library.display_books( )
 library.borrow_book(101)
-
 library.display_books()
-
 library.return_book(101)
-
 library.display_books()
