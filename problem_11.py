@@ -15,6 +15,5 @@ digits = [1, 2, 3]
 
 # Function call
 result = plusOne(digits)
-
 # Output
 print("Output:", result)
