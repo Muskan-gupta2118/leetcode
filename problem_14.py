@@ -11,8 +11,6 @@ def climbStairs(n):
         second = third
 
     return second
-
-
 # Example input
 n = 5
 
