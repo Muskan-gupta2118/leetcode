@@ -17,8 +17,6 @@ def mySqrt(x):
             right = mid - 1
 
     return ans
-
-
 # Example input
 x = 8
 
