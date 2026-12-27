@@ -22,8 +22,6 @@ def addBinary(a, b):
         carry = total // 2
 
     return result
-
-
 # Example input
 a = "1010"
 b = "1011"
