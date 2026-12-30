@@ -15,7 +15,6 @@ def mySqrt(x):
             left = mid + 1
         else:
             right = mid - 1
-
     return ans
 # Example input
 x = 8
