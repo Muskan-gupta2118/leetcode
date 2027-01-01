@@ -12,7 +12,6 @@ def climbStairs(n):
     return second
 # Example input
 n = 5
-
 # Function call
 result = climbStairs(n)
 
