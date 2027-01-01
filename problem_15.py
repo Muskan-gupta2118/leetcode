@@ -14,8 +14,6 @@ def deleteDuplicates(head):
             current = current.next  # move forward
 
     return head
-
-
 # Helper function to print linked list
 def printList(head):
     while head:
