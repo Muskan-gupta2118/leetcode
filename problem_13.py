@@ -18,7 +18,6 @@ def mySqrt(x):
     return ans
 # Example input
 x = 8
-
 # Function call
 result = mySqrt(x)
 
