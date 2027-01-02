@@ -18,8 +18,6 @@ def merge(nums1, m, nums2, n):
         nums1[k] = nums2[j]
         j -= 1
         k -= 1
-
-
 # Example input
 nums1 = [1, 2, 3, 0, 1, 0]
 m = 3
