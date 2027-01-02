@@ -9,8 +9,6 @@ def maxProfit(prices):
             max_profit = price - min_price  # best profit
 
     return max_profit
-
-
 # Example input
 prices = [7, 1, 5, 3, 6, 4]
 
