@@ -8,8 +8,6 @@ def isPalindrome(s):
 
     # Check palindrome
     return cleaned == cleaned[::-1]
-
-
 # Example input
 s = "A man, a plan, a canal: Panama"
 
